@@ -1,0 +1,15 @@
+id = "wawla"
+name = "What Are We Looking At"
+version = "0.1.0"
+description = "Shows what the crosshair is looking at: block name, hardness and blast resistance (opt-in), break progress, harvest hint, beehives, enchanting power, player head owners, villager details, armour durability and held enchantments. A port of Darkhax's WAWLA to the Horizon mod API."
+authors = ["WAWLA port for Horizon"]
+license = "LGPL-2.1-only"
+credits = "Original WAWLA by Darkhax; ported to Horizon."
+homepage = "https://github.com/Darkhax-Minecraft/WAWLA"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "270ff61ea2211b977b3706fcc369f707ecc18afc6bf7837799dd4c93c07c43d307be95e49bacda3cb78404420cf5068c618801ec93ee176f2cfd1ab5c11d7f44"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
