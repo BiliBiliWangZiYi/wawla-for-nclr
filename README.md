@@ -1,6 +1,6 @@
 # What Are We Looking At for NCLR
 
-Port of [What Are We Looking At](https://github.com/Darkhax-Minecraft/WAWLA) to the Horizon mod API, built for the pinned 6-patch SDK (`69ab572` + patches 0001-0006).
+Port of [What Are We Looking At](https://github.com/Darkhax-Minecraft/WAWLA) to the Horizon mod API, built for the current NCLR engine (`69ab572` + NCLR's 45 iOS patches + NclRf's engine series).
 
 - Mod id: `wawla`
 - Version: `0.1.0`
